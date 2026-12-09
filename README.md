@@ -170,11 +170,11 @@ Pemeriksaan `error.log` mencatat aktivitas restart Apache, peringatan terkait se
 │   ├── tls-sertifikat.txt
 │   └── log-troubleshooting.txt
 ├── diagram/
-│   ├── arsitektur-sistem-web.png
-│   └── flowchart-alur.png
+│   ├── arsitektur sistem web.png
+│   └── flowchart alur.png
 ├── dokumen/
 │   ├── PPT_PROJEK_SO.pdf
-│   └── PROPOSAL_KEL4_SO.txt
+│   └── PROPOSAL_KEL4_SO.pdf
 └── screenshot/
 ```
 
