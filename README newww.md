@@ -170,8 +170,12 @@ Pemeriksaan `error.log` mencatat aktivitas restart Apache, peringatan terkait se
 │   ├── tls-sertifikat.txt
 │   └── log-troubleshooting.txt
 ├── diagram/
-├── screenshot/
-└── dokumen/
+│   ├── arsitektur-sistem-web.png
+│   └── flowchart-alur.png
+├── dokumen/
+│   ├── PPT_PROJEK_SO.pdf
+│   └── PROPOSAL_KEL4_SO.txt
+└── screenshot/
 ```
 
 Folder `website/`, `perintah/`, `diagram/`, `screenshot/`, dan `dokumen/` dilengkapi dengan berkas hasil kerja kelompok. Isi folder `hasil-uji/` merupakan ringkasan hasil yang didokumentasikan pada Bab V laporan.
