@@ -180,6 +180,11 @@ Pemeriksaan `error.log` mencatat aktivitas restart Apache, peringatan terkait se
 
 Folder `website/`, `perintah/`, `diagram/`, `screenshot/`, dan `dokumen/` dilengkapi dengan berkas hasil kerja kelompok. Isi folder `hasil-uji/` merupakan ringkasan hasil yang didokumentasikan pada Bab V laporan.
 
+## Video Demo
+
+Video demo dan dokumentasi proyek tersedia di Google Drive:
+[Video Proyek SO Tim 4](https://drive.google.com/drive/folders/1vsn8ZDg41KcvGfTaHq8fo1-bsQ_8UjUX?usp=drive_link)
+
 ## Keamanan Repository
 
 - Jangan mengunggah private key (`.key`, `.pem`), password, token, atau informasi rahasia lainnya.
