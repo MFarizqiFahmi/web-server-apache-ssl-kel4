@@ -153,7 +153,7 @@ Pemeriksaan `error.log` mencatat aktivitas restart Apache, peringatan terkait se
 ├── skrip/
 │   └── web_server_kel4.sh
 ├── perintah/
-│   └── daftar-perintah-terminal
+│   └── printah.txt
 ├── konfigurasi/
 │   ├── situs1.conf
 │   ├── situs2.conf
